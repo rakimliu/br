@@ -1,0 +1,408 @@
+/* 资源库样式 */
+.resource-library {
+  padding: 0;
+}
+
+/* 工具栏样式 */
+.toolbar-card {
+  margin-bottom: 16px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.toolbar-card .ant-card-body {
+  padding: 16px 24px;
+}
+
+/* 上传进度样式 */
+.upload-progress-card {
+  margin-bottom: 16px;
+  border-radius: 8px;
+  border-left: 4px solid #1890ff;
+}
+
+.upload-progress-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.upload-progress-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.progress-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.file-name {
+  font-size: 14px;
+  color: #262626;
+  font-weight: 500;
+}
+
+.progress-text {
+  font-size: 12px;
+  color: #8c8c8c;
+}
+
+/* 资源列表卡片样式 */
+.resource-list-card {
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.resource-list-card .ant-card-body {
+  padding: 24px;
+}
+
+/* 加载状态 */
+.loading-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 200px;
+}
+
+/* 网格视图样式 */
+.resource-card {
+  border-radius: 8px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  border: 1px solid #f0f0f0;
+}
+
+.resource-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.resource-cover {
+  position: relative;
+  height: 160px;
+  background: #fafafa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.resource-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.resource-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 48px;
+  color: #8c8c8c;
+}
+
+.resource-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.resource-card:hover .resource-overlay {
+  opacity: 1;
+}
+
+.resource-name {
+  font-size: 14px;
+  font-weight: 500;
+  color: #262626;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.resource-info {
+  margin-top: 8px;
+}
+
+.resource-size {
+  font-size: 12px;
+  color: #8c8c8c;
+  margin-bottom: 4px;
+}
+
+.resource-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+/* 列表视图样式 */
+.resource-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.resource-list-item {
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+.resource-list-item:hover {
+  background: #fafafa;
+  border-color: #d9d9d9;
+}
+
+.resource-icon-small {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f5f5f5;
+  border-radius: 6px;
+  font-size: 20px;
+  color: #1890ff;
+}
+
+.resource-list-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.resource-list-info .resource-name {
+  font-size: 14px;
+  font-weight: 500;
+  color: #262626;
+}
+
+.resource-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: #8c8c8c;
+}
+
+/* 分页样式 */
+.pagination-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 1px solid #f0f0f0;
+}
+
+/* 预览模态框样式 */
+.resource-preview {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.preview-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 300px;
+  background: #fafafa;
+  border-radius: 8px;
+  padding: 24px;
+}
+
+.document-preview {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  text-align: center;
+}
+
+.preview-info {
+  padding: 16px;
+  background: #fafafa;
+  border-radius: 8px;
+}
+
+.preview-info h3 {
+  margin-bottom: 16px;
+  color: #262626;
+}
+
+.preview-info p {
+  margin-bottom: 8px;
+  color: #595959;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .toolbar-card .ant-row {
+    flex-direction: column;
+    gap: 16px;
+  }
+  
+  .toolbar-card .ant-space {
+    flex-wrap: wrap;
+  }
+  
+  .resource-card {
+    margin-bottom: 16px;
+  }
+  
+  .resource-cover {
+    height: 120px;
+  }
+  
+  .resource-icon {
+    font-size: 36px;
+  }
+  
+  .pagination-container {
+    margin-top: 24px;
+  }
+  
+  .ant-pagination {
+    text-align: center;
+  }
+}
+
+@media (max-width: 576px) {
+  .resource-library {
+    padding: 0;
+  }
+  
+  .toolbar-card .ant-card-body {
+    padding: 12px 16px;
+  }
+  
+  .resource-list-card .ant-card-body {
+    padding: 16px;
+  }
+  
+  .resource-cover {
+    height: 100px;
+  }
+  
+  .resource-icon {
+    font-size: 28px;
+  }
+  
+  .resource-list-info .resource-name {
+    font-size: 13px;
+  }
+  
+  .resource-meta {
+    font-size: 11px;
+  }
+}
+
+/* 动画效果 */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.resource-card {
+  animation: fadeInUp 0.3s ease-out;
+}
+
+.resource-list-item {
+  animation: fadeInUp 0.3s ease-out;
+}
+
+/* 空状态样式 */
+.ant-empty {
+  padding: 60px 0;
+}
+
+.ant-empty-description {
+  color: #8c8c8c;
+  font-size: 14px;
+}
+
+/* 标签样式优化 */
+.ant-tag {
+  border-radius: 4px;
+  font-size: 11px;
+  line-height: 18px;
+  padding: 0 6px;
+}
+
+/* 按钮组样式 */
+.ant-btn-group .ant-btn {
+  border-radius: 0;
+}
+
+.ant-btn-group .ant-btn:first-child {
+  border-radius: 6px 0 0 6px;
+}
+
+.ant-btn-group .ant-btn:last-child {
+  border-radius: 0 6px 6px 0;
+}
+
+/* 下拉菜单样式 */
+.ant-dropdown-menu {
+  border-radius: 8px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.ant-dropdown-menu-item {
+  border-radius: 4px;
+  margin: 4px 8px;
+}
+
+/* 搜索框样式 */
+.ant-input-search .ant-input-group .ant-input {
+  border-radius: 6px 0 0 6px;
+}
+
+.ant-input-search .ant-input-search-button {
+  border-radius: 0 6px 6px 0;
+}
+
+/* 选择器样式 */
+.ant-select-selector {
+  border-radius: 6px !important;
+}
+
+.ant-select-multiple .ant-select-selection-item {
+  border-radius: 4px;
+}
+
+/* 进度条样式 */
+.ant-progress-line {
+  margin: 0;
+}
+
+.ant-progress-bg {
+  border-radius: 4px;
+}
+
+/* 工具提示样式 */
+.ant-tooltip {
+  font-size: 12px;
+}
+
+.ant-tooltip-inner {
+  border-radius: 4px;
+}

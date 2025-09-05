@@ -1,0 +1,356 @@
+/* 内容编辑器样式 */
+.content-editor-layout {
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  min-height: 100vh;
+}
+
+.editor-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  padding: 20px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  animation: fadeInUp 0.6s ease-out;
+}
+
+.editor-card {
+  border: none;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-radius: 12px;
+  background: white;
+  animation: fadeInUp 0.6s ease-out;
+}
+
+.editor-toolbar {
+  padding: 16px;
+  background: #fafafa;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.editor-toolbar .ant-btn {
+  border-radius: 6px;
+  transition: all 0.3s ease;
+  margin-right: 4px;
+}
+
+.editor-toolbar .ant-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.rich-editor {
+  transition: all 0.3s ease;
+  background: white;
+}
+
+.rich-editor:focus {
+  border-color: #1890ff !important;
+  box-shadow: 0 0 0 2px rgba(24, 144, 255, 0.2);
+}
+
+.rich-editor img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin: 16px 0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.rich-editor img:hover {
+  transform: scale(1.02);
+}
+
+.rich-editor video,
+.rich-editor audio {
+  max-width: 100%;
+  border-radius: 8px;
+  margin: 16px 0;
+}
+
+.rich-editor p {
+  margin-bottom: 12px;
+  line-height: 1.6;
+}
+
+.rich-editor ul,
+.rich-editor ol {
+  margin: 16px 0;
+  padding-left: 32px;
+}
+
+.rich-editor li {
+  margin-bottom: 8px;
+}
+
+.rich-editor a {
+  color: #1890ff;
+  text-decoration: none;
+}
+
+.rich-editor a:hover {
+  text-decoration: underline;
+}
+
+.media-card {
+  height: fit-content;
+  border: none;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-radius: 12px;
+  animation: fadeInUp 0.6s ease-out 0.2s both;
+}
+
+.media-card .ant-card-head {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 12px 12px 0 0;
+}
+
+.media-card .ant-card-head-title {
+  color: white;
+  font-weight: 600;
+}
+
+.upload-area {
+  border: 2px dashed #d9d9d9;
+  border-radius: 8px;
+  background: #fafafa;
+  transition: all 0.3s ease;
+  min-height: 120px;
+}
+
+.upload-area:hover {
+  border-color: #1890ff;
+  background: #f0f8ff;
+  transform: translateY(-2px);
+}
+
+.upload-area .ant-upload-drag-icon {
+  margin-bottom: 16px;
+}
+
+.media-list {
+  max-height: 400px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.media-item {
+  margin-bottom: 12px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  border: 1px solid #f0f0f0;
+}
+
+.media-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+  border-color: #1890ff;
+}
+
+.media-preview {
+  margin-bottom: 8px;
+  overflow: hidden;
+  border-radius: 4px;
+}
+
+.preview-modal-content {
+  max-height: 70vh;
+  overflow-y: auto;
+  border-radius: 8px;
+  background: white;
+}
+
+/* 媒体包装器样式 */
+.media-wrapper {
+  margin: 16px 0;
+  text-align: center;
+  border: 1px solid #f0f0f0;
+  border-radius: 8px;
+  padding: 8px;
+  background: #fafafa;
+}
+
+/* 响应式设计 */
+@media (max-width: 1200px) {
+  .editor-header {
+    flex-direction: column;
+    gap: 16px;
+    align-items: stretch;
+  }
+  
+  .editor-header .ant-space {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .content-editor-layout .ant-layout-content {
+    padding: 16px;
+  }
+  
+  .editor-toolbar {
+    padding: 12px;
+  }
+  
+  .editor-toolbar .ant-space {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  
+  .media-card {
+    margin-top: 16px;
+  }
+  
+  .rich-editor {
+    min-height: 300px !important;
+  }
+  
+  .ant-col {
+    margin-bottom: 16px;
+  }
+}
+
+/* 动画效果 */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 自定义滚动条 */
+.media-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.media-list::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 3px;
+}
+
+.media-list::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 3px;
+}
+
+.media-list::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+.preview-modal-content::-webkit-scrollbar {
+  width: 8px;
+}
+
+.preview-modal-content::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+.preview-modal-content::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 4px;
+}
+
+.preview-modal-content::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+/* 选择器和输入框样式 */
+.ant-select {
+  border-radius: 6px;
+}
+
+.ant-select:hover .ant-select-selector {
+  border-color: #1890ff;
+}
+
+input[type="color"] {
+  transition: all 0.3s ease;
+}
+
+input[type="color"]:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* 媒体预览容器样式 */
+.media-preview-container {
+  background: #fafafa;
+  border-radius: 12px;
+  padding: 20px;
+  min-height: 200px;
+}
+
+.media-preview-container img {
+  transition: transform 0.3s ease;
+}
+
+.media-preview-container img:hover {
+  transform: scale(1.02);
+}
+
+.media-preview-container video {
+  background: #000;
+}
+
+.media-preview-container audio {
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.1));
+}
+
+/* 媒体预览悬停效果 */
+.media-preview {
+  position: relative;
+  overflow: hidden;
+}
+
+.media-preview::after {
+  content: '👁️ 点击预览';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.7);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  border-radius: 4px;
+}
+
+.media-preview:hover::after {
+  opacity: 1;
+}
+
+/* 媒体信息样式 */
+.media-info {
+  background: white;
+  border-radius: 8px;
+  padding: 16px;
+  margin-top: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.media-info p {
+  margin: 8px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.media-info strong {
+  color: #1890ff;
+  min-width: 80px;
+}

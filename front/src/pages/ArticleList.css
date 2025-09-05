@@ -1,0 +1,177 @@
+/* 文章列表样式 */
+.article-list {
+  padding: 0;
+}
+
+/* 工具栏样式 */
+.toolbar-card {
+  margin-bottom: 16px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.toolbar-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.toolbar-left {
+  display: flex;
+  align-items: center;
+}
+
+.toolbar-right {
+  display: flex;
+  align-items: center;
+}
+
+/* 文章列表卡片样式 */
+.article-list-card {
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+/* 加载状态 */
+.loading-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 200px;
+}
+
+/* 文章项样式 */
+.article-item {
+  padding: 24px 0;
+  border-bottom: 1px solid #f0f0f0;
+  transition: all 0.3s ease;
+}
+
+.article-item:hover {
+  background: #fafafa;
+  border-radius: 8px;
+  margin: 0 -16px;
+  padding: 24px 16px;
+}
+
+.article-item:last-child {
+  border-bottom: none;
+}
+
+.article-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.article-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #262626;
+  cursor: pointer;
+  transition: color 0.3s ease;
+  flex: 1;
+  margin-right: 16px;
+}
+
+.article-title:hover {
+  color: #1890ff;
+}
+
+.article-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.article-summary {
+  color: #595959;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 8px;
+}
+
+.article-info {
+  display: flex;
+  align-items: center;
+  font-size: 13px;
+  color: #8c8c8c;
+}
+
+.article-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+/* 空状态样式 */
+.ant-empty {
+  padding: 60px 0;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .toolbar-content {
+    flex-direction: column;
+    gap: 16px;
+    align-items: stretch;
+  }
+  
+  .toolbar-right .ant-space {
+    flex-wrap: wrap;
+  }
+  
+  .article-title-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  
+  .article-title {
+    margin-right: 0;
+  }
+  
+  .article-info .ant-space {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 576px) {
+  .article-item {
+    padding: 16px 0;
+  }
+  
+  .article-item:hover {
+    margin: 0 -12px;
+    padding: 16px 12px;
+  }
+  
+  .article-title {
+    font-size: 16px;
+  }
+  
+  .article-summary {
+    font-size: 13px;
+  }
+  
+  .article-info {
+    font-size: 12px;
+  }
+}
+
+/* 动画效果 */
+.article-item {
+  animation: fadeInUp 0.3s ease-out;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

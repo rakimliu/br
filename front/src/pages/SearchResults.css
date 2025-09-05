@@ -1,0 +1,243 @@
+/* 搜索结果页面样式 */
+.search-results {
+  padding: 0;
+}
+
+/* 搜索头部样式 */
+.search-header-card {
+  margin-bottom: 16px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.search-info {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid #f0f0f0;
+  color: #595959;
+  font-size: 14px;
+}
+
+.search-info strong {
+  color: #1890ff;
+}
+
+/* 搜索结果卡片样式 */
+.search-results-card {
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.search-results-content {
+  min-height: 400px;
+}
+
+/* 加载状态 */
+.loading-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 200px;
+}
+
+/* 搜索结果项样式 */
+.search-result-item {
+  padding: 20px 0;
+  border-bottom: 1px solid #f0f0f0;
+  transition: all 0.3s ease;
+}
+
+.search-result-item:hover {
+  background: #fafafa;
+  border-radius: 8px;
+  margin: 0 -16px;
+  padding: 20px 16px;
+}
+
+.search-result-item:last-child {
+  border-bottom: none;
+}
+
+.result-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.result-title span {
+  font-size: 16px;
+  font-weight: 600;
+  color: #262626;
+  flex: 1;
+}
+
+.result-description {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.result-summary {
+  color: #595959;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.no-description {
+  color: #bfbfbf;
+  font-style: italic;
+}
+
+.result-meta {
+  display: flex;
+  align-items: center;
+  font-size: 13px;
+  color: #8c8c8c;
+}
+
+.result-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+/* 高亮样式 */
+mark {
+  background-color: #fff2e8;
+  color: #fa541c;
+  padding: 0 2px;
+  border-radius: 2px;
+  font-weight: 500;
+}
+
+/* 标签页样式 */
+.ant-tabs-tab {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.ant-tabs-tab-active .ant-tabs-tab-btn {
+  color: #1890ff;
+}
+
+/* 空状态样式 */
+.ant-empty {
+  padding: 60px 0;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .search-header-card .ant-row {
+    flex-direction: column;
+    gap: 16px;
+  }
+  
+  .result-title {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  
+  .result-meta .ant-space {
+    flex-wrap: wrap;
+  }
+  
+  .search-result-item {
+    padding: 16px 0;
+  }
+  
+  .search-result-item:hover {
+    margin: 0 -12px;
+    padding: 16px 12px;
+  }
+}
+
+@media (max-width: 576px) {
+  .result-title span {
+    font-size: 15px;
+  }
+  
+  .result-summary {
+    font-size: 13px;
+  }
+  
+  .result-meta {
+    font-size: 12px;
+  }
+  
+  .ant-tabs-tab {
+    font-size: 14px;
+  }
+}
+
+/* 动画效果 */
+.search-result-item {
+  animation: fadeInUp 0.3s ease-out;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 搜索框样式 */
+.ant-input-search-large .ant-input {
+  font-size: 16px;
+  border-radius: 8px 0 0 8px;
+}
+
+.ant-input-search-large .ant-input-search-button {
+  border-radius: 0 8px 8px 0;
+  height: 48px;
+}
+
+/* 按钮样式 */
+.ant-btn-lg {
+  height: 48px;
+  border-radius: 8px;
+}
+
+/* 头像样式 */
+.ant-avatar {
+  flex-shrink: 0;
+}
+
+/* 列表项元信息样式 */
+.ant-list-item-meta-title {
+  margin-bottom: 8px;
+}
+
+.ant-list-item-meta-description {
+  color: #595959;
+}
+
+/* 标签样式 */
+.ant-tag {
+  border-radius: 4px;
+  font-size: 12px;
+}
+
+/* 操作按钮样式 */
+.ant-list-item-action {
+  margin-left: 16px;
+}
+
+.ant-list-item-action > li {
+  padding: 0 4px;
+}
+
+/* 搜索信息样式 */
+.search-info {
+  background: #f6f8fa;
+  padding: 12px 16px;
+  border-radius: 6px;
+  margin-top: 16px;
+  border: none;
+}
